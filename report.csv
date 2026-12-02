@@ -1,2 +1,5 @@
 score,title,company,salary,location,source,posted,url,why
-133,Senior QA Engineer,Trax,,United States,RemoteJobs.org,2026-12-02,https://remotejobs.org/remote-jobs/senior-qa-engineer-trax,+25 playwright; +15 cypress; +10 selenium; +15 api testing; +15 etl; +10 data pipeline; +10 sql; +10 ci/cd; +5 docker; +8 aws; +10 senior
+101,Lead QA Engineer,Akersystems,,Remote/Home Based,Arbeitnow,2026-12-02,https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-qa-engineer-458942,+25 playwright; +15 etl; +10 ci/cd; +5 jenkins; +5 github actions; +5 docker; +8 aws; +20 sdet; +8 lead
+78,"QA Engineer - Mobile, App - B2C",cozycozy,,"Paris, Île-de-France, France",Arbeitnow,2026-12-02,https://www.arbeitnow.fr/jobs/companies/cozycozy/qa-engineer-mobile-app-b2c-paris-29293,+25 playwright; +15 cypress; +10 selenium; +8 lead; +20 worldwide
+61,QA Engineer – Web & Mobile (B2C) - VIE - Budapest,cozycozy,,"Paris, Île-de-France, France",Arbeitnow,2026-12-02,https://www.arbeitnow.fr/jobs/companies/cozycozy/qa-engineer-web-mobile-b2c-vie-budapest-paris-357362,+25 playwright; +8 rest api; +10 sql; +10 ci/cd; +8 lead
+48,Automation Engineer (m/f/d),Quantum-Systems GmbH,,"Rostock, Mecklenburg-Vorpommern, Germany",Arbeitnow,2026-12-02,https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/automation-engineer-rostock-99746,+8 lead; +20 worldwide; +20 europe
