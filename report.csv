@@ -1,2 +1,3 @@
 score,title,company,salary,location,source,posted,url,why
-53,QA Engineer,nice,,,Arbeitnow,2026-12-10,https://www.arbeitnow.co.uk/jobs/companies/nice/qa-engineer-80684,+15 api testing; +10 sql; +8 lead; +20 worldwide
+118,Ingénieur Support Technique & QA,Quantificare - Quartier Latin,,Biot,Arbeitnow,2026-12-10,https://www.arbeitnow.fr/jobs/companies/quantificare-quartier-latin/ingenieur-support-technique-qa-biot-225844,+25 playwright; +15 cypress; +10 selenium; +15 pytest; +15 python; +10 sql; +10 ci/cd; +5 jenkins; +5 github actions; +8 lead
+118,Senior QA Automation Engineer,Proxify,,Time zone: CET (+/- 3 hours),WorkingNomads,2026-12-10,https://www.workingnomads.com/job/go/2086614/,+25 playwright; +15 cypress; +10 selenium; +15 python; +10 sql; +10 ci/cd; +5 jenkins; +5 github actions; +5 docker; +8 aws; +10 senior
